@@ -1,0 +1,6 @@
+{
+  "name": "Mamak Demo",
+  "description": "Offline Malaysian mamak stall ordering, kitchen tracker, and menu management demo with English and Bahasa Melayu toggle.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
